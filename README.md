@@ -1,0 +1,2 @@
+# RuralRise
+Earnnig website
